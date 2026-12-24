@@ -6,7 +6,7 @@ in its Settings.
 
 Each release `companion-desktop-v<version>` carries:
 
-- `kombify-companion-<version>-x64.msi`, the per-user installer (unsigned; Windows code signing is not used yet);
+- `kombify-companion-<version>-x64.msi`, the per-user installer (signed with our publisher certificate since 0.84.16);
 - `SHA256SUMS.txt`, its SHA-256;
 - `SHA256SUMS.txt.sig`, a minisign Ed25519 signature over `SHA256SUMS.txt`, bound to the release version.
 
